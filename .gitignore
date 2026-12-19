@@ -1,3 +1,23 @@
+
+# Virtual environment
 .venv/
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Testing and linting cache
 .pytest_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+
+# macOS system files
+.DS_Store
